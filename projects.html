@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | Student Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="components.js"></script>
+</head>
+<body class="bg-floral text-ink font-sans leading-relaxed">
+<div id="navbar"></div>
+<main class="max-w-6xl mx-auto px-4 pt-12">
+<h1 class="font-serif font-bold text-4xl">ผลงานและโครงงาน</h1>
+<div class="flex flex-wrap gap-2 mt-6">
+  <button data-f="all" class="f px-4 py-2 rounded-full bg-taupe text-floral">ทั้งหมด</button>
+  <button data-f="academic" class="f px-4 py-2 rounded-full bg-oat">วิชาการ</button>
+  <button data-f="creative" class="f px-4 py-2 rounded-full bg-oat">กิจกรรม/สร้างสรรค์</button>
+</div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+  <article class="card bg-white rounded-2xl overflow-hidden border border-oat flex flex-col" data-cat="academic" data-title="กรองน้ำจากกากกาแฟ" data-desc="โครงงานวิทยาศาสตร์ทดลองใช้กากกาแฟเป็นตัวดูดซับโลหะหนักในน้ำ ทดลองซ้ำ 5 ครั้ง ผลลดสารปนเปื้อนได้ราว 40% (ตัวอย่าง) ได้รับรางวัลเหรียญทองระดับเขตพื้นที่การศึกษา">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project1.jpg -->
+    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="กรองน้ำจากกากกาแฟ" class="aspect-video w-full object-cover">
+    <div class="p-5 flex flex-col flex-1"><h3 class="font-serif font-semibold text-xl">กรองน้ำจากกากกาแฟ</h3>
+      <p class="text-sm mt-1 text-taupe">วิชาการ</p>
+      <button class="detail mt-auto pt-4 text-left underline text-taupe">ดูรายละเอียดเพิ่มเติม</button></div>
+  </article>
+  <article class="card bg-white rounded-2xl overflow-hidden border border-oat flex flex-col" data-cat="academic" data-title="แอปจัดตารางอ่านหนังสือ" data-desc="เว็บแอปที่ให้ผู้ใช้ใส่วันสอบและรายวิชา แล้วระบบจัดตารางอ่านให้อัตโนมัติ พัฒนาด้วย HTML, CSS, JavaScript มีเพื่อนในระดับชั้นใช้งานจริงกว่า 50 คน">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project2.jpg -->
+    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="แอปจัดตารางอ่านหนังสือ" class="aspect-video w-full object-cover">
+    <div class="p-5 flex flex-col flex-1"><h3 class="font-serif font-semibold text-xl">แอปจัดตารางอ่านหนังสือ</h3>
+      <p class="text-sm mt-1 text-taupe">วิชาการ</p>
+      <button class="detail mt-auto pt-4 text-left underline text-taupe">ดูรายละเอียดเพิ่มเติม</button></div>
+  </article>
+  <article class="card bg-white rounded-2xl overflow-hidden border border-oat flex flex-col" data-cat="academic" data-title="งานวิจัยเรื่องการใช้เวลาหน้าจอ" data-desc="สำรวจนักเรียน 200 คน วิเคราะห์ความสัมพันธ์ระหว่างเวลาหน้าจอกับผลการเรียน เขียนรายงานและนำเสนอในงานวิชาการของโรงเรียน">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project3.jpg -->
+    <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="งานวิจัยเรื่องการใช้เวลาหน้าจอ" class="aspect-video w-full object-cover">
+    <div class="p-5 flex flex-col flex-1"><h3 class="font-serif font-semibold text-xl">งานวิจัยเรื่องการใช้เวลาหน้าจอ</h3>
+      <p class="text-sm mt-1 text-taupe">วิชาการ</p>
+      <button class="detail mt-auto pt-4 text-left underline text-taupe">ดูรายละเอียดเพิ่มเติม</button></div>
+  </article>
+  <article class="card bg-white rounded-2xl overflow-hidden border border-oat flex flex-col" data-cat="creative" data-title="โครงการสอนน้องอ่านเขียน" data-desc="ริเริ่มและเป็นหัวหน้าโครงการจิตอาสา สอนนักเรียนประถม 30 คน เป็นเวลา 3 เดือน จัดสื่อการสอนและวัดผลก่อน-หลังเรียน">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project4.jpg -->
+    <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="โครงการสอนน้องอ่านเขียน" class="aspect-video w-full object-cover">
+    <div class="p-5 flex flex-col flex-1"><h3 class="font-serif font-semibold text-xl">โครงการสอนน้องอ่านเขียน</h3>
+      <p class="text-sm mt-1 text-taupe">กิจกรรม/สร้างสรรค์</p>
+      <button class="detail mt-auto pt-4 text-left underline text-taupe">ดูรายละเอียดเพิ่มเติม</button></div>
+  </article>
+  <article class="card bg-white rounded-2xl overflow-hidden border border-oat flex flex-col" data-cat="creative" data-title="ภาพประกอบนิทรรศการโรงเรียน" data-desc="ออกแบบและวาดภาพประกอบธีมสิ่งแวดล้อมสำหรับนิทรรศการวันวิทยาศาสตร์ ใช้สีน้ำและตกแต่งต่อด้วยโปรแกรมกราฟิก">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project5.jpg -->
+    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="ภาพประกอบนิทรรศการโรงเรียน" class="aspect-video w-full object-cover">
+    <div class="p-5 flex flex-col flex-1"><h3 class="font-serif font-semibold text-xl">ภาพประกอบนิทรรศการโรงเรียน</h3>
+      <p class="text-sm mt-1 text-taupe">กิจกรรม/สร้างสรรค์</p>
+      <button class="detail mt-auto pt-4 text-left underline text-taupe">ดูรายละเอียดเพิ่มเติม</button></div>
+  </article>
+  <article class="card bg-white rounded-2xl overflow-hidden border border-oat flex flex-col" data-cat="creative" data-title="กิจกรรมระดมทุนชมรม" data-desc="วางแผนและบริหารทีม 12 คน จัดกิจกรรมระดมทุนซื้ออุปกรณ์ให้ชมรมคอมพิวเตอร์ ได้ยอดตามเป้าหมายภายใน 2 สัปดาห์">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project6.jpg -->
+    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมระดมทุนชมรม" class="aspect-video w-full object-cover">
+    <div class="p-5 flex flex-col flex-1"><h3 class="font-serif font-semibold text-xl">กิจกรรมระดมทุนชมรม</h3>
+      <p class="text-sm mt-1 text-taupe">กิจกรรม/สร้างสรรค์</p>
+      <button class="detail mt-auto pt-4 text-left underline text-taupe">ดูรายละเอียดเพิ่มเติม</button></div>
+  </article>
+</div>
+</main>
+
+<!-- Modal รายละเอียดผลงาน -->
+<div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4">
+  <div class="bg-floral rounded-2xl max-w-2xl w-full max-h-[92vh] overflow-auto relative">
+    <button id="closeModal" class="absolute top-2 right-4 text-3xl text-white drop-shadow" aria-label="ปิด">×</button>
+    <!-- รูปใน Modal ดึงจากรูปปกของการ์ดโดยอัตโนมัติ (แก้ที่การ์ดเท่านั้น) -->
+    <img id="mImg" src="" alt="" class="w-full aspect-video object-cover rounded-t-2xl">
+    <div class="p-6"><h2 id="mTitle" class="font-serif font-bold text-2xl"></h2><p id="mDesc" class="mt-3"></p></div>
+  </div>
+</div>
+<script>
+const cards = [...document.querySelectorAll('.card')], modal = document.getElementById('modal');
+document.querySelectorAll('.f').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.f').forEach(x => x.className = 'f px-4 py-2 rounded-full bg-oat');
+  b.className = 'f px-4 py-2 rounded-full bg-taupe text-floral';
+  cards.forEach(c => c.classList.toggle('hidden', b.dataset.f !== 'all' && c.dataset.cat !== b.dataset.f));
+});
+cards.forEach(c => c.querySelector('.detail').onclick = () => {
+  const img = c.querySelector('img');
+  document.getElementById('mImg').src = img.src.replace('w=800','w=1400');
+  document.getElementById('mImg').alt = c.dataset.title;
+  document.getElementById('mTitle').textContent = c.dataset.title;
+  document.getElementById('mDesc').textContent = c.dataset.desc;
+  modal.classList.remove('hidden'); modal.classList.add('flex');
+});
+const closeM = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+document.getElementById('closeModal').onclick = closeM;
+modal.onclick = e => { if (e.target === modal) closeM(); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeM(); });
+</script>
+<div id="footer"></div>
+</body></html>

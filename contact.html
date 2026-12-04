@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | Student Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@500;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="components.js"></script>
+</head>
+<body class="bg-floral text-ink font-sans leading-relaxed">
+<div id="navbar"></div>
+<main class="max-w-6xl mx-auto px-4 pt-12">
+<h1 class="font-serif font-bold text-4xl">ติดต่อ</h1>
+<div class="grid md:grid-cols-2 gap-10 mt-8">
+  <section>
+    <ul class="space-y-3 text-lg">
+      <li>📧 อีเมล: <a class="underline" href="mailto:kawintida@example.com">kawintida@example.com</a></li>
+      <li>📞 โทร: <a class="underline" href="tel:0812345678">081-234-5678</a></li>
+      <li>💬 Line ID: kawintida.p</li>
+      <li>📷 Instagram: @kawintida.p</li>
+    </ul>
+    <div class="mt-6 inline-block bg-oat rounded-2xl p-4">
+      <!-- เปลี่ยนเป็น QR Code Line ของคุณ: images/qrcode.png -->
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/example" alt="QR Code Line" class="w-40 h-40 object-cover rounded-lg bg-white">
+      <p class="text-sm text-center mt-2">สแกนเพื่อเพิ่มเพื่อนใน Line</p>
+    </div>
+  </section>
+  <form id="form" class="bg-white border border-oat rounded-2xl p-6 space-y-4">
+    <label class="block">ชื่อ<input required class="mt-1 w-full border border-oat rounded-lg px-3 py-2 focus:outline-taupe"></label>
+    <label class="block">อีเมล<input type="email" required class="mt-1 w-full border border-oat rounded-lg px-3 py-2 focus:outline-taupe"></label>
+    <label class="block">ข้อความ<textarea rows="5" required class="mt-1 w-full border border-oat rounded-lg px-3 py-2 focus:outline-taupe"></textarea></label>
+    <button class="bg-taupe text-floral px-6 py-3 rounded-full hover:bg-ink">ส่งข้อความ</button>
+    <p id="ok" class="hidden text-taupe">ส่งข้อความเรียบร้อยแล้ว ขอบคุณค่ะ (เดโม — ยังไม่ได้เชื่อมระบบส่งอีเมลจริง)</p>
+  </form>
+</div>
+</main>
+<script>
+document.getElementById('form').onsubmit = e => { e.preventDefault(); e.target.reset(); document.getElementById('ok').classList.remove('hidden'); };
+</script>
+<div id="footer"></div>
+</body></html>
